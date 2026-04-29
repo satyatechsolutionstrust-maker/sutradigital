@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 100">
+  <defs>
+    <linearGradient id="ge" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#6c5ce7"/>
+      <stop offset="100%" style="stop-color:#00cec9"/>
+    </linearGradient>
+  </defs>
+  
+  <!-- Infinity shape -->
+  <path d="M25 48 C25 28, 50 28, 55 48 C60 68, 85 68, 85 48 C85 28, 60 28, 55 48 C50 68, 25 68, 25 48Z" 
+        stroke="url(#ge)" stroke-width="2.5" fill="none"/>
+  
+  <!-- Binary digits along the infinity path -->
+  <text x="22" y="40" font-family="'Courier New', monospace" font-size="8" fill="#6c5ce7" opacity="0.7">1</text>
+  <text x="32" y="32" font-family="'Courier New', monospace" font-size="8" fill="#6c5ce7" opacity="0.5">0</text>
+  <text x="44" y="36" font-family="'Courier New', monospace" font-size="8" fill="#7c6cf0" opacity="0.6">1</text>
+  <text x="62" y="36" font-family="'Courier New', monospace" font-size="8" fill="#3da8a6" opacity="0.6">0</text>
+  <text x="74" y="32" font-family="'Courier New', monospace" font-size="8" fill="#00cec9" opacity="0.5">1</text>
+  <text x="82" y="40" font-family="'Courier New', monospace" font-size="8" fill="#00cec9" opacity="0.7">1</text>
+  <text x="82" y="60" font-family="'Courier New', monospace" font-size="8" fill="#00cec9" opacity="0.5">0</text>
+  <text x="72" y="66" font-family="'Courier New', monospace" font-size="8" fill="#3da8a6" opacity="0.6">1</text>
+  <text x="62" y="62" font-family="'Courier New', monospace" font-size="8" fill="#7c6cf0" opacity="0.5">0</text>
+  <text x="44" y="62" font-family="'Courier New', monospace" font-size="8" fill="#6c5ce7" opacity="0.6">1</text>
+  <text x="32" y="66" font-family="'Courier New', monospace" font-size="8" fill="#6c5ce7" opacity="0.5">0</text>
+  <text x="22" y="60" font-family="'Courier New', monospace" font-size="8" fill="#6c5ce7" opacity="0.7">0</text>
+  
+  <!-- Ripple from center -->
+  <circle cx="55" cy="48" r="3" fill="url(#ge)"/>
+  <circle cx="55" cy="48" r="10" fill="none" stroke="url(#ge)" stroke-width="0.6" opacity="0.2"/>
+  
+  <!-- Brand text -->
+  <text x="110" y="45" font-family="'Poppins', Arial, sans-serif" font-size="32" font-weight="700" fill="#00cec9">सूत्र</text>
+  <text x="195" y="45" font-family="'Poppins', Arial, sans-serif" font-size="32" font-weight="700" fill="#ffffff">Digital</text>
+  <text x="110" y="68" font-family="'Poppins', Arial, sans-serif" font-size="10" fill="#888" letter-spacing="2.5">EVERY SOLUTION HAS A FORMULA</text>
+</svg>
